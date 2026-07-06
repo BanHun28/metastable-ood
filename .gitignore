@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+data/*
+results/*
+!data/.gitkeep
+!results/.gitkeep
+*.parquet
+*.ckpt
+.gstack/
+
+# local tooling
+.claude/
+.ipynb_checkpoints/
+*.npz
+
+# personal / private (공개 제외)
+CV_반훈*
+연구계획서_반훈*
+예상질문답변.md
+연구요약*

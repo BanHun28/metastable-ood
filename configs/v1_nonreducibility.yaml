@@ -1,0 +1,6 @@
+# V1 non-reducibility (C2)
+model: EleutherAI/pythia-160m   # small, fast; scale up later
+controls: [renyi2, grad_norm]
+target: delta
+matched_pairs: {eps_entropy: 0.02, eps_grad: 0.02, min_delta_gap: 0.3}
+pass: {r2_max: 0.5}             # R^2(delta~controls) below this supports C2

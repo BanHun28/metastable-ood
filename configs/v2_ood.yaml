@@ -1,0 +1,6 @@
+# V2 causal / OOD (C3 + C4)
+id_dataset: imagenet-1k
+ood_dataset: imagenet-c        # severities 1..5 (2510.18358)
+n_per_group: 20
+methods: [regime, entropy, grad, oracle]   # oracle = DiverseViT label-dependent upper bound
+controls: {match_by_layer: true, watch_backup_suppression: true}
